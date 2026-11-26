@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Қазақтың ұлттық ойындары 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<header class="top">
+  <div class="brand" data-go="home">
+    <svg viewBox="0 0 40 40" class="logo"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 6v28M6 20h28M10 10l20 20M30 10L10 30" stroke="currentColor" stroke-width="1.6"/><circle cx="20" cy="20" r="6" fill="currentColor"/></svg>
+    <div><b data-i="brand"></b><small data-i="brandSub"></small></div>
+  </div>
+  <nav class="nav">
+    <a data-go="home" data-i="navHome"></a>
+    <a data-go="games" data-i="navGames"></a>
+    <a data-go="history" data-i="navHistory"></a>
+    <a data-go="rating" data-i="navRating"></a>
+    <a data-go="quiz" data-i="navQuiz"></a>
+  </nav>
+  <div class="tools">
+    <button id="snd" class="chip" title="Sound">♪</button>
+    <button id="lang" class="chip">РУС</button>
+  </div>
+</header>
+<div class="orn"></div>
+
+<!-- game toolbar -->
+<div id="gamebar" class="gamebar hidden">
+  <b id="gtitle"></b>
+  <button class="btn ghost" id="gRules" data-i="rules"></button>
+  <button class="btn ghost" id="gRestart" data-i="restart"></button>
+  <button class="btn ghost" id="gExit" data-i="exit"></button>
+</div>
+
+<main id="pages"></main>
+<div id="hud"></div>
+<div id="modal" class="modal hidden"><div class="card mcard"><button class="x" id="mclose">×</button><div id="mbody"></div></div></div>
+<div id="toast" class="toast"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
